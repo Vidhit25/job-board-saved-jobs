@@ -42,6 +42,6 @@ I used a JSON file instead of a database because the assignment only requires si
 
 I would add user accounts so each user can maintain their own saved jobs, improve accessibility, and add more automated tests for error handling and concurrent file updates.
 
+### Tools used
 
-
-AI assistance was used for parts of the saved-jobs implementation and test development. I reviewed, integrated, tested, and refined the code.
+AI assistance (Chat GPT) was used for parts of the saved-jobs implementation and test development. I reviewed, integrated, tested, and refined the code.
