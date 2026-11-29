@@ -41,3 +41,7 @@ I used a JSON file instead of a database because the assignment only requires si
 ### What I would do next
 
 I would add user accounts so each user can maintain their own saved jobs, improve accessibility, and add more automated tests for error handling and concurrent file updates.
+
+
+
+AI assistance was used for parts of the saved-jobs implementation and test development. I reviewed, integrated, tested, and refined the code.
